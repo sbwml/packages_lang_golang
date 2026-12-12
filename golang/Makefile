@@ -20,7 +20,7 @@ GO_SOURCE_URLS:=https://dl.google.com/go/ \
 
 PKG_SOURCE:=go$(PKG_VERSION).src.tar.gz
 PKG_SOURCE_URL:=$(GO_SOURCE_URLS)
-PKG_HASH:=38a96ab39eb5d784eef205f3028d62adbd1cc4a6a3640918f9d8f9939c6f9a78
+PKG_HASH:=7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01
 
 PKG_MAINTAINER:=Jeffery To <jeffery.to@gmail.com>
 PKG_LICENSE:=BSD-3-Clause
